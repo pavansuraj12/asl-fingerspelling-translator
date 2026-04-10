@@ -1,0 +1,7 @@
+asl_alphabet/
+asl_digits/
+landmarks_data.pkl
+asl-alphabet.zip
+synthetic-asl-numbers.zip
+__pycache__/
+*.pyc
